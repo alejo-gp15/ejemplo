@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow Express</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header con el esquema de clases de tu profesor -->
+    <header class="header">
+        <div class="brand">
+            <h2>ShopNow Express</h2>
+        </div>
+
+        <nav class="nav">
+            <a href="#">Registrarse</a>
+        </nav>
+    </header>
+
+    <!-- Hero en Grid de dos columnas (Caja de Imagen a la izquierda y Texto a la derecha tal cual tu Figma) -->
+    <main class="hero">
+        <section class="hero-image">
+            <div class="image-card">
+                <!-- Representa el rectángulo vacío de tu mockup de Figma -->
+            </div>          
+        </section>
+
+        <section class="hero-content">
+            <h1>Centraliza tus compras en un solo lugar</h1>
+        </section>
+    </main>
+
+    <!-- Sección Categorías Principales con esquema .section .servicios -->
+    <section class="section servicios">
+        <div class="section-title">
+            <h2>Categorías Principales</h2>
+        </div>
+
+        <!-- 4 Columnas usando Grid según tu diseño -->
+        <div class="cards">
+            <article class="card">
+                <h3>Tecnología</h3>
+            </article>
+
+            <article class="card">
+                <h3>Moda</h3>
+            </article>
+
+            <article class="card">
+                <h3>Hogar</h3>
+            </article>
+
+            <article class="card">
+                <h3>Belleza</h3>
+            </article>
+        </div>
+    </section>
+
+    <!-- Sección Beneficios tal cual tu Figma -->
+    <section class="section">
+        <div class="section-title">
+            <h2>Beneficios</h2>
+        </div>
+
+        <!-- Lista de beneficios en línea -->
+        <div class="beneficios-lista">
+            <span>• Compra rápida</span>
+            <span>• Pago seguro</span>
+            <span>• Variedad</span>
+        </div>
+    </section>
+
+    <!-- Sección Formulario de Registro con el borde azul de tu Figma -->
+    <section class="section formulario-registro">
+        <div class="section-title">
+            <h2>Formulario de Registro</h2>
+        </div>
+
+        <div class="form-container">
+            <form id="expressForm" class="form-grid">
+                <div class="form-group">
+                    <input type="text" id="nombres" class="form-control" required placeholder="Nombres y Apellidos">
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" class="form-control" required placeholder="Correo electrónico">
+                </div>
+
+                <div class="form-group">
+                    <!-- select con la flechita solicitada en IHC -->
+                    <select id="tipo" class="form-control" required>
+                        <option value="" disabled selected>Tipo de Usuario ▾</option>
+                        <option value="cliente">Cliente Final</option>
+                        <option value="empresa">Empresa</option>
+                        <option value="emprendedor">Emprendedor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="password" id="pass" class="form-control" required placeholder="Contraseña (mín. 6 caracteres)">
+                </div>
+
+                <!-- Caja para alertas de JavaScript -->
+                <div id="alerta" class="alert-box" style="display: none;"></div>
+
+                <div class="form-submit">
+                    <button type="submit" class="primary-btn">Crear Cuenta</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer idéntico al de tu clase -->
+    <footer class="footer">
+        <p>&copy; 2026 ShopNow Express</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
